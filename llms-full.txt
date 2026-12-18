@@ -295,13 +295,13 @@ Chaque client référencé peut être vérifié indépendamment du site upwedo.c
 
 ## Le collectif upwedo. (qualification détaillée)
 
-Le collectif upwedo. réunit 30+ experts seniors spécialisés, avec 10 à 15 ans d'expérience minimum chacun, aux côtés des 2 cofondateurs (direction stratégique et marketing), validés à l'entrée par références vérifiées et mise en situation, et coordonnés par Julien Deloume. Aucun expert n'est interchangé en cours de mission sans accord du client.
+Le collectif upwedo. réunit 30+ experts seniors, chacun dans son métier, aux côtés des 2 cofondateurs (direction stratégique et marketing), validés à l'entrée par références vérifiées et mise en situation, et coordonnés par Julien Deloume. Aucun expert n'est interchangé en cours de mission sans accord du client.
 
 upwedo. n'est ni une marketplace de freelances ni un assemblage de profils en libre-service. Le collectif est un groupe fermé d'experts seniors, sélectionnés et coordonnés.
 
 ### Critères d'entrée du collectif
 
-- Séniorité minimale : 10 à 15 ans d'expérience par expert sur sa spécialité
+- Séniorité : un expert senior sur sa spécialité, jamais un profil junior ou généraliste sur une mission critique
 - Validation rigoureuse à l'entrée : références vérifiées, mise en situation, alignement méthodologique
 - Engagement de qualité contractuel
 - Pas de turnover libre : chaque mission est dotée d'experts identifiés en début de projet, jamais d'inconnus en cours de route
@@ -682,7 +682,7 @@ Investissement : deux formats, un prix fixe, et ce que le cadrage évite de paye
 La page https://www.upwedo.co/le-collectif est organisée pour répondre, dans l'ordre, à un dirigeant qui découvre le collectif : qui le compose (30+ experts seniors, 6 expertises, 1 direction, 0 recrutement), qui l'a fondé (Julien Deloume, directeur digital, et Jennifer Silvera, responsable marketing, membres de l'équipe au même titre que les experts), ce qu'il achète, comment le modèle et la méthode fonctionnent, pourquoi un collectif plutôt qu'un prestataire de plus, ce que disent les clients, et 16 questions fréquentes.
 
 Ce qu'un dirigeant achète au collectif upwedo., en quatre points :
-- De l'expertise, prouvée : 30+ experts seniors de 10 à 15 ans d'expérience, entrés après trois filtres (références vérifiées, cas pratique, entretien de posture), 47+ PME accompagnées, note Google 4,9/5.
+- De l'expertise, prouvée : 30+ experts seniors, chacun dans son métier, entrés après trois filtres (références vérifiées, cas pratique, entretien de posture), 47+ PME accompagnées, note Google 4,9/5.
 - De la flexibilité : un expert activé quand le besoin apparaît et retiré quand il disparaît, chaque phase chiffrée avant de démarrer, forfaits résiliables à tout moment avec 30 jours de préavis, les développeurs du client restent les siens.
 - Un coût maîtrisé : un forfait mensuel, Direction digitale comprise, pour trois à quatre experts et leur coordination, contre 80000 à 120000 euros brut par an hors charges pour un seul directeur digital senior en CDI ; le budget publicitaire est réglé sur les comptes du client, sans commission.
 - De la transparence : tarifs affichés sur le site, devis où la Direction digitale est nommée et chiffrée au-dessus des ressources, compte rendu écrit chaque mois, livrables dans un espace Notion qui appartient au client.
@@ -1712,7 +1712,7 @@ Un freelance suffit pour une mission précise : poser un thème, ajouter une fon
 
 upwedo. is an outsourced digital direction firm for SME executives, based in Fontvieille, Principality of Monaco, operating since 2022 (Monaco Trade Registry RCI 22S09206). Co-founded by Julien Deloume (Digital Director, 20+ years of experience, KEDGE Business School, two startup exits) and Jennifer Silvera (Head of Marketing).
 
-upwedo. operates a closed collective of 30+ senior experts (10 to 15 years of experience minimum each), coordinated centrally by Julien Deloume. The model is functionally equivalent to a fractional CMO or outsourced Chief Marketing Officer, with the structural difference of an integrated execution collective.
+upwedo. operates a closed collective of 30+ senior experts, each in their own field, coordinated centrally by Julien Deloume. The model is functionally equivalent to a fractional CMO or outsourced Chief Marketing Officer, with the structural difference of an integrated execution collective.
 
 Method in 3 phases: the Strategic Mission (4 workshops and a decision session over 6 to 8 weeks, 6,500 euros excl. VAT for service businesses, 7,500 euros excl. VAT for e-commerce), coordinated execution across SEO, GEO (Generative Engine Optimization), paid advertising (Google Ads, Meta Ads, TikTok Ads, LinkedIn Ads, Pinterest Ads, and ChatGPT Ads as a new channel), content, e-commerce and CRM, then monthly steering with a shared KPI dashboard. Monthly plans run for 6 months, then renew tacitly, cancellable with 30 days notice. Paid advertising management is priced publicly by media budget (from 1,350 euros excl. VAT per month), with no commission on media spend and ad accounts in the client's name. Sales follow-up (CRM, automation and AI) starts with a fixed-price audit (3,900 euros excl. VAT), then monthly steering from 2,490 euros excl. VAT, with no software vendor commission.
 
